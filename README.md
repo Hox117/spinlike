@@ -2,7 +2,7 @@
 
 A turn-based game built around roulette-based decisions, procedural map generation, and strategic progression.
 
-**Co-created by Hox117, Arfeos, and SergiMaMo.**
+**Co-created by Gabriel Arráez, Ángel Martínez, and Sergio Martinez.**
 
 Developed collaboratively by a three-person team during [The Very Serious Juniper Dev Game Jam](https://itch.io/jam/theveryseriousjuniperdevgamejam).
 

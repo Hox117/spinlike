@@ -4,7 +4,7 @@ A turn-based game built around roulette-based decisions, procedural map generati
 
 **Co-created by Hox117, Arfeos, and SergiMaMo.**
 
-Developed collaboratively by a three-person team during a Game Jam.
+Developed collaboratively by a three-person team during [The Very Serious Juniper Dev Game Jam](https://itch.io/jam/theveryseriousjuniperdevgamejam).
 
 ## About the Project
 

@@ -72,8 +72,8 @@ The project includes several systems working together to handle gameplay:
 **Co-created by:**
 
 - **Hox117** — [GitHub](https://github.com/Hox117)
-- **Arfeos**
-- **SergiMaMo**
+- **Arfeos** — [GitHub](https://github.com/Arfeos)
+- **SergiMaMo** — [GitHub](https://github.com/SergiMaMo)
 
 ## Repository
 

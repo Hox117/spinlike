@@ -19,13 +19,13 @@ At the beginning of each run, the entire map is generated as a branching tree wi
 <!-- Replace these filenames with the actual GIF names in the Screenshots folder. -->
 
 ### Main Menu
-![Main Menu](Screenshots/main-menu.gif)
+![Main Menu](Screenshots/main-menu.GIF)
 
 ### Gameplay
-![Gameplay](Screenshots/gameplay.gif)
+![Gameplay](Screenshots/gameplay.GIF)
 
 ### Procedural Map
-![Procedural Map](Screenshots/procedural-map.gif)
+![Procedural Map](Screenshots/procedural-map.GIF)
 
 ## Gameplay Features
 
